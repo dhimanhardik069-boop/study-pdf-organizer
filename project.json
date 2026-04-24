@@ -1,0 +1,20 @@
+{
+  "overview": "A personal study PDF organizer that lets you upload and sort PDF documents into 10 subject columns: Chemistry, Physics, Biology, History, Civics, Geography, Computer, Hindi, English Language, and English Literature.",
+  "features": [
+    "Upload PDFs and assign to a subject",
+    "10-column subject dashboard",
+    "Download or delete any PDF",
+    "Filename, size, and upload date shown per file",
+    "Horizontal scrolling on mobile"
+  ],
+  "category": "productivity",
+  "tags": [
+    "pdf",
+    "study",
+    "organizer",
+    "education",
+    "documents",
+    "subjects"
+  ],
+  "last_updated": "2026-04-24T11:13:19.788Z"
+}

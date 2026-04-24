@@ -1,0 +1,36 @@
+// Version: 1.0.0
+type ExternalBlob__671167343 = Blob;
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type PdfEntry__192585695 =
+  {
+    fileSize : Nat;
+    filename : Text;
+    id : PdfId__410519909;
+    storageKey : ExternalBlob__671167343;
+    subject : Subject__792665087;
+    uploadedAt : Int
+  };
+type PdfId__410519909 = Nat;
+type Subject__792665087 =
+  {
+    #Biology;
+    #Chemistry;
+    #Civics;
+    #Computer;
+    #EnglishLanguage;
+    #EnglishLiterature;
+    #Geography;
+    #Hindi;
+    #History;
+    #Physics
+  };
+actor {
+  stable var nextPdfId : Nat;
+  stable pdfs :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?PdfEntry__192585695]];
+      var elementIndex : Nat__490723111
+    }
+};
